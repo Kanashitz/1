@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated GIF Viewer</title>
+    
+    <style>
+        /* CSS to center the content and set up the background */
+        body {
+            /* Full viewport height to ensure centering works correctly */
+            min-height: 100vh;
+            /* Use Flexbox to align content perfectly in the center */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+            background-color: #e6eef5; /* Very light blue background */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* Container for the image and text, acting as a styled card */
+        .gif-container {
+            width: 90%;
+            max-width: 450px; /* Limit max width for desktop view */
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        /* Title styling */
+        .title {
+            font-size: 24px;
+            color: #3b82f6; /* Blue text color */
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        /* Wrapper for the GIF itself */
+        .image-wrapper {
+            border: 4px solid #93c5fd; /* Light blue border */
+            border-radius: 8px;
+            overflow: hidden; /* Ensures the image respects the border radius */
+            margin-bottom: 15px;
+            line-height: 0; /* Important to remove any extra space under the image */
+        }
+
+        /* Image responsiveness */
+        .image-wrapper img {
+            width: 100%;
+            height: auto;
+            display: block; /* Removes baseline gap */
+        }
+
+        /* Caption text */
+        .caption {
+            font-size: 16px;
+            color: #4b5563;
+        }
+
+        /* Simple animation on the container for a modern feel */
+        .gif-container:hover {
+            box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
+            transform: translateY(-2px);
+            transition: all 0.3s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="gif-container">
+        <h1 class="title">GOODLUCK ROWSIE</h1>
+        
+        <div class="image-wrapper">
+            <!-- Updated: Using a different, known working GIF link (Source: Giphy) -->
+            <img 
+                src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExd3VxdHhxMzdlbWt6anBpMTU3eGVpanAwbnNweHFjbmE3bHV2eThrZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/msdAR299EZidpjCX6W/giphy.gif" 
+                alt="Animated GIF of a playful interaction or wave" 
+                onerror="this.onerror=null; this.src='https://placehold.co/400x300/a5b4fc/3730a3?text=GIF+Failed+to+Load'"
+            >
+        </div>
+
+        <p class="caption">
+            This adorable cat wants to say goodluck!!!
+        </p>
+    </div>
+
+</body>
+</html>
